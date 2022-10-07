@@ -1,3 +1,0 @@
-yoreonore
-girgirbigbr
-fiefbuiebfiu
